@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hellomanhwa.github.io/sitemap.xml
